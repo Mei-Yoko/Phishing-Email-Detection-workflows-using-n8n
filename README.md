@@ -13,12 +13,15 @@ Email Authentication mechanisms and predefined phishing indicators
 - Config : configuration settings, it defines operational settings, risk scoring thresholds, detection weights and reference lists.
 - SPF : prevents email spoofing by specifying the authorized IP addresses that send emails from a domain
 - DKIM : uses cryptographic signatures to verify an email message’s authenticity and integrity
-- DMARC : provides domain owners to specify how to handle authentication failures. It allows senders to instruct email providers on whether to deliver, quarantine, reject emails that fail authentication checks. 
+- DMARC : provides domain owners to specify how to handle authentication failures. It allows senders to instruct email providers on whether to deliver, quarantine, reject emails that fail authentication checks.
+  
 3. Threat Intelligence
 Extracted IOCs are conditionally analyzed using external threat intelligence results including urls, domains, ip addresses, email addresses, hashes
+
 4. Email Analysis and Classification
-The workflow combines external threat intelligence services (VirusTotal, urlscan.io) and AI Agent uses a locally hosted Ollama model to analyze suspicious emails and determine their risk classification.  
-5. Gmail Label, Email alert and Report
+The workflow combines external threat intelligence services (VirusTotal, urlscan.io) and AI Agent uses a locally hosted Ollama model to analyze suspicious emails and determine their risk classification.
+
+6. Gmail Label, Email alert and Report
 
 | Classification | Gmail label | Email alert |
 | :------------- | :---------- | :---------- |
