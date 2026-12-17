@@ -8,7 +8,8 @@ Automated, multi-layered phishing and social engineering detection pipeline buil
 ## Technical documentation
 1. Email Collection
 The workflow automatically monitors incoming emails using the Gmail Trigger node, then Get message node to retrieve a single message email information.
-2. Config and Detection Logic 
+
+2. Config and Detection Logic
 Email Authentication mechanisms and predefined phishing indicators
 - Config : configuration settings, it defines operational settings, risk scoring thresholds, detection weights and reference lists.
 - SPF : prevents email spoofing by specifying the authorized IP addresses that send emails from a domain
