@@ -40,3 +40,14 @@ The workflow combines external threat intelligence services (VirusTotal, urlscan
 - Google Sheets
 - Docker
 
+## Prerequisites
+- Google Cloud OAuth
+- Virustotal x-api key
+- urlscan.io API key
+- Ollama API key
+
+## Limitations
+- AI's analysis can have different results on different runs
+- LLMs can hallucinate data may occasionally fabricate or misinterpret findings
+- Insufficient reference dataset for accurate classification outdated `dataset` records can limit classification accuracy
+- Detection Error: risk of False Negative (flagging safe emails) and  False Positive (missing actual phishing)
