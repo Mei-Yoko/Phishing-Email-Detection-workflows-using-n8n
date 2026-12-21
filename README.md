@@ -40,7 +40,7 @@ The workflow combines external threat intelligence services (VirusTotal, urlscan
 - Google Sheets
 - Docker
 
-##Prerequisites
+## Prerequisites
 Google Cloud OAuth
 Virustotal x-api key
 urlscan.io API key
