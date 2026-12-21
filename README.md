@@ -41,7 +41,7 @@ The workflow combines external threat intelligence services (VirusTotal, urlscan
 - Docker
 
 ## Prerequisites
-Google Cloud OAuth
-Virustotal x-api key
-urlscan.io API key
-Ollama API key
+- Google Cloud OAuth
+- Virustotal x-api key
+- urlscan.io API key
+- Ollama API key
