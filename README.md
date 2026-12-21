@@ -45,3 +45,9 @@ The workflow combines external threat intelligence services (VirusTotal, urlscan
 - Virustotal x-api key
 - urlscan.io API key
 - Ollama API key
+
+## Limitations
+- AI's analysis can have different results on different runs
+- LLMs can hallucinate data
+- Dataset is inadequate of data to train the AI Agent
+- Warning for (True Negative, False Positive)
