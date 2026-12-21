@@ -48,6 +48,6 @@ The workflow combines external threat intelligence services (VirusTotal, urlscan
 
 ## Limitations
 - AI's analysis can have different results on different runs
-- LLMs can hallucinate data
-- Dataset is inadequate of data to train the AI Agent
-- Warning for (True Negative, False Positive)
+- LLMs can hallucinate data may occasionally fabricate or misinterpret findings
+- Insufficient reference dataset for accurate classification outdated `dataset` records can limit classification accuracy
+- Detection Error: risk of False Negative (flagging safe emails) and  False Positive (missing actual phishing)
